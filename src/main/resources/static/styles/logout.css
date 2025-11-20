@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.logout-container {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.logout-container h2 {
+  color: #6c63ff;
+}
+
+.manual-link {
+  margin-top: 15px;
+  display: inline-block;
+  color: #6c63ff;
+  text-decoration: none;
+}

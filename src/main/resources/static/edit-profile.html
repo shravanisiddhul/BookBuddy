@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Profile - BookBuddy</title>
+  <link rel="stylesheet" href="styles/edit-profile.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">📘 BookBuddy</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="books.html">Explore</a></li>
+      <li><a href="profile.html">Back to Profile</a></li>
+    </ul>
+  </nav>
+
+  <main class="profile-container">
+    <h2>Edit Your Profile</h2>
+
+    <!-- Avatar Upload -->
+	<label class="avatar-upload" for="avatarInput">
+	  <img id="avatarPreview" src="uploads/default.png" alt="Profile Picture" />
+	  <span class="plus-icon">+</span>
+	  <input type="file" id="avatarInput" name="avatar" accept="image/*" hidden />
+	</label>
+
+    <form id="editForm" class="edit-form" enctype="multipart/form-data">
+      <input type="text" id="editName" name="name" placeholder="Your Name" required />
+      <input type="email" id="editEmail" name="email" placeholder="Your Email" required />
+      <input type="text" id="editGenre" name="favGenre" placeholder="Favorite Genre" />
+      <button type="submit" id="saveBtn">Save</button>
+    </form>
+  </main>
+
+  <script src="scripts/edit-profile.js"></script>
+</body>
+</html>

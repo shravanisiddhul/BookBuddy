@@ -1,0 +1,160 @@
+/* Base Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f7fb;
+  color: #333;
+}
+
+/* Navbar Styles */
+.navbar {
+  background: linear-gradient(90deg, #6c63ff, #867fff);
+  color: white;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #e2e2ff;
+}
+
+/* Profile Container */
+.profile-container {
+  max-width: 400px;
+  min-height: 460px;
+  margin: 50px auto 60px;
+  padding: 32px 25px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-container h2 {
+  margin-top: 0;
+  margin-bottom: 28px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Form Styles */
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edit-form input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.edit-form input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2);
+  outline: none;
+}
+
+/* Save Button */
+#saveBtn {
+  background: linear-gradient(90deg, #6c63ff, #867fff);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  margin-top: 20px;
+}
+
+#saveBtn:hover {
+  opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .profile-container {
+    margin: 30px 16px;
+    padding: 24px;
+  }
+
+  .edit-form input {
+    font-size: 14px;
+  }
+
+  #saveBtn {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+/* Avatar Upload */
+.avatar-upload {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 3px solid #6c63ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0ff;
+}
+
+.avatar-upload img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.avatar-upload .plus-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #6c63ff;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 4px 6px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  pointer-events: none;
+}

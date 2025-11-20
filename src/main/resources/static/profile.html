@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Profile - BookBuddy</title>
+  <link rel="stylesheet" href="styles/profile.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">📘 BookBuddy</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="books.html">Explore</a></li>
+      <li><a href="recommendations.html">Recommendations</a></li>
+      <li><a href="profile.html" class="active">Profile</a></li>
+      <li><a href="logout.html">Logout</a></li>
+    </ul>
+  </nav>
+
+  <main class="profile-container">
+    <section class="profile-header">
+		<img id="avatarImg" class="avatar" alt="Profile Picture" src="uploads/default.png" />
+      <div>
+        <h2 id="username">Loading...</h2>
+        <p id="email">Loading...</p>
+        <a href="edit-profile.html" class="edit-btn">Edit Profile</a>
+      </div>
+    </section>
+
+    <section class="activity">
+      <h3>Your Activity</h3>
+      <p><strong>Total Books Read:</strong> <span id="totalRead">0</span></p>
+      <p><strong>Favorite Genre:</strong> <span id="favGenre">Loading...</span></p>
+    </section>
+
+    <section class="saved-books">
+      <h3>📚 Your Books</h3>
+      <div id="bookGrid" class="books-grid">
+        <!-- JS will inject book cards here -->
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts/profile.js"></script>
+</body>
+</html>

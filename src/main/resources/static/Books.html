@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookBuddy - Books</title>
+  <link rel="stylesheet" href="styles/Books.css" />
+</head>
+<body>
+
+	<nav class="navbar">
+	  <div class="logo">📘 BookBuddy</div>
+	  <ul class="nav-links">
+	    <li><a href="index.html">Home</a></li>
+	    <li><a href="books.html">Explore</a></li>
+	    <li><a href="profile.html">Profile</a></li>
+	    <li><a href="login.html">Login</a></li>
+	  </ul>
+	</nav>
+
+  <header>
+    <h1>📚 Explore Books</h1>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="searchInput" placeholder="Search by title or author" />
+    <select id="genreFilter">
+      <option value="">All Genres</option>
+      <option value="Fantasy">Fantasy</option>
+      <option value="Science Fiction">Science Fiction</option>
+      <option value="Romance">Romance</option>
+      <option value="Thriller">Thriller</option>
+      <option value="Non-Fiction">Non-Fiction</option>
+	  <option value="Biography">Biography</option>
+    </select>
+    <select id="sortBy">
+      <option value="title">Sort by Title</option>
+      <option value="averageRating">Sort by Rating</option>
+      <option value="id">Newest First</option>
+    </select>
+  </div>
+
+  <main>
+    <div id="booksList" class="books-list"></div>
+
+    <div class="pagination">
+      <button id="prevPage">Previous</button>
+      <span id="pageInfo">Page 1</span>
+      <button id="nextPage">Next</button>
+    </div>
+  </main>
+
+  <script src="scripts/Books.js"></script>
+</body>
+</html>

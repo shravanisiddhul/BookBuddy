@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookBuddy - Home</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+
+	<nav class="navbar">
+	  <div class="logo">📘 BookBuddy</div>
+	  <ul class="nav-links">
+	    <li><a href="index.html">Home</a></li>
+	    <li><a href="Books.html">Explore Books</a></li>
+	    <li><a href="recommendations.html">Recommendations</a></li>
+	    <li><a href="profile.html">Profile</a></li>
+	    <li><a href="login.html">Login</a></li>
+	  </ul>
+	</nav>
+  <header>
+    <h1>📚 Welcome to BookBuddy</h1>
+    <p>Your Personal Reading Assistant ✨</p>
+  </header>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search books or authors...">
+    <button onclick="handleSearch()">Search</button>
+  </div>
+
+  <div class="section">
+    <h2 style="text-align: center;">Popular Genres</h2>
+    <div class="genres">
+      <a href="Books.html?genre=Fantasy"><div class="genre">Fantasy</div></a>
+      <a href="Books.html?genre=Science%20Fiction"><div class="genre">Science Fiction</div></a>
+      <a href="Books.html?genre=Romance"><div class="genre">Romance</div></a>
+      <a href="Books.html?genre=Thriller"><div class="genre">Thriller</div></a>
+      <a href="Books.html?genre=Non-Fiction"><div class="genre">Non-Fiction</div></a>
+      <a href="Books.html?genre=Biography"><div class="genre">Biography</div></a>
+    </div>
+  </div>
+
+
+  <div class="section">
+    <h2 style="text-align: center;">Get Started</h2>
+	<div class="cta-buttons">
+	  <a href="Books.html" class="cta">Explore Books</a>
+	  <div class="cta">Get Personalized Suggestions</div>
+	</div>
+
+  </div>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
